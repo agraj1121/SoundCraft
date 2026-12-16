@@ -18,7 +18,7 @@ A glassmorphic ambient audio mixer and Pomodoro focus timer built with **React**
 ## Getting Started
 
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/soundcraft.git
+git clone [https://github.com/](https://github.com/)<your-username>/SoundCraft.git
 cd soundcraft
 npm install
 npm run dev
