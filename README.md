@@ -2,6 +2,8 @@
 
 A glassmorphic ambient audio mixer and Pomodoro focus timer built with **React**, **TypeScript**, **Tailwind CSS**, and the native **Web Audio API**.
 
+![SoundCraft Homepage](./public/homepage.png)
+
 ## Features
 - **6-Layer Procedural Audio Engine:** Synthesizes soft rain, distant thunder swells, crackling fire, café ambience, mechanical keystrokes, and deep brown noise directly in the browser with zero external audio files.
 - **Independent Track Controls & Master Gain:** Real-time per-track volume sliders with smooth gain ramping, animated equalizer indicators, and global master volume.
@@ -24,6 +26,6 @@ npm install
 npm run dev
 ```
 
-## Author 
+## Author
 
 Agraj Shukla
